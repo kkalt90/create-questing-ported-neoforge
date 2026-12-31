@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "elocindev.create_questing.neoforge.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "QuestScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
